@@ -1,6 +1,6 @@
-# ContactSphere — Smart Contact Management System
+# ContactSphere 
 
-A secure, responsive **Contact Management Web Application** built using Java and Spring Boot. ContactSphere enables users to manage contacts, authenticate securely, and upload profile images using Cloudinary.
+A secure, responsive **ContactSphere Web Application** built using Java and Spring Boot. ContactSphere enables users to manage contacts, authenticate securely, and upload profile images using Cloudinary.
 
 ## Features
 
@@ -22,8 +22,6 @@ A secure, responsive **Contact Management Web Application** built using Java and
 - **Frontend:** Thymeleaf, HTML, Tailwind CSS, JavaScript
 - **Integrations:** Cloudinary, Spring Mail, Mailtrap
 - **Build Tool:** Maven
-
-## Getting Started
 
 ### Prerequisites
 
@@ -77,8 +75,6 @@ Open [http://localhost:8080](http://localhost:8080).
 ## Project Status
 
 Core application features implemented. Production deployment is pending.
-
-**Live Demo:** Coming soon.
 
 ## Author
 
