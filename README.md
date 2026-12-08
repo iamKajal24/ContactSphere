@@ -88,6 +88,3 @@ Core application features implemented. Production deployment is pending.
 
 [View Source Code](https://github.com/iamKajal24/ContactSphere)
 
----
-
-_Note: Update, delete, and other feature claims should match the final tested implementation. Remove any feature that is not implemented._
